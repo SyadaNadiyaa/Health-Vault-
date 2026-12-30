@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HealthVault — Your health, organised</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="brand-mark">✚</span><span>Health<span>Vault</span></span></a>
+  <div class="workspace-label">WORKSPACE</div>
+  <nav>
+    <button class="nav-link active" data-page="dashboard"><span>▦</span> Overview</button>
+    <button class="nav-link" data-page="records"><span>▤</span> Medical records</button>
+    <button class="nav-link" data-page="healthcard"><span>▣</span> Health card</button>
+    <button class="nav-link" data-page="assistant"><span>✧</span> AI assistant <em>NEW</em></button>
+  </nav>
+  <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">?</div><b>Need a hand?</b><p>Your health information, organised in one place.</p></div><div class="profile-mini"><div class="avatar">A</div><div><b>Alex Morgan</b><small>Personal account</small></div><span class="dots">···</span></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="mobile-brand">✚ HealthVault</div><div class="crumb">Workspace <span>/</span> <b id="crumb-name">Overview</b></div><div class="top-actions"><span class="secure">◈ Private workspace</span><button class="icon-btn" aria-label="Notifications">♧</button><div class="avatar small">A</div></div></header>
+<section class="page active-page" id="dashboard">
+  <div class="welcome-row"><div><div class="eyebrow">MONDAY, YOUR HEALTH AT A GLANCE</div><h1>Your health, <span>in one place.</span></h1><p class="sub">A clearer picture of your health starts here.</p></div><button class="primary" data-go="records">＋ Add a record</button></div>
+  <div class="notice"><span class="notice-symbol">✦</span><div><b>Welcome to your HealthVault</b><p>This is a sample workspace. Add your own records after secure storage is connected.</p></div><button class="dismiss" aria-label="Dismiss">×</button></div>
+  <div class="section-heading"><div><h2>Health snapshot</h2><p>A quick overview of your health information</p></div><span class="muted-pill">DEMO DATA</span></div>
+  <div class="stat-grid">
+    <article class="stat-card"><div class="stat-top"><span>Medical records</span><span class="stat-icon blue">▤</span></div><strong>08</strong><small>Across 3 categories</small><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+    <article class="stat-card"><div class="stat-top"><span>Upcoming visits</span><span class="stat-icon violet">♡</span></div><strong>01</strong><small>Next: General check-up</small><div class="stat-foot">View your appointments <b>→</b></div></article>
+    <article class="stat-card"><div class="stat-top"><span>Health card</span><span class="stat-icon green">▣</span></div><strong>Ready</strong><small>Demo card preview available</small><div class="stat-foot" data-go="healthcard">Open health card <b>→</b></div></article>
+  </div>
+  <div class="content-grid">
+    <article class="panel"><div class="panel-head"><div><h2>Recent records</h2><p>Your latest saved documents</p></div><button class="text-btn" data-go="records">View all →</button></div><div class="record-list">
+      <div class="record-row"><span class="file-icon pdf">PDF</span><div class="record-info"><b>Blood test report</b><small>Laboratory · 12 Dec 2026</small></div><span class="tag">Lab report</span></div>
+      <div class="record-row"><span class="file-icon rx">RX</span><div class="record-info"><b>Prescription</b><small>Dr. Sample · 04 Dec 2026</small></div><span class="tag">Prescription</span></div>
+      <div class="record-row"><span class="file-icon img">IMG</span><div class="record-info"><b>Chest X-ray</b><small>Radiology · 28 Nov 2026</small></div><span class="tag">Scan</span></div>
+    </div></article>
+    <article class="panel activity"><div class="panel-head"><div><h2>Quick actions</h2><p>Keep everything up to date</p></div></div><button class="action-row" data-go="records"><span class="action-icon blue">＋</span><span><b>Upload a medical record</b><small>Add a report or prescription</small></span><b>→</b></button><button class="action-row" data-go="healthcard"><span class="action-icon green">▣</span><span><b>View health card</b><small>Review your shareable card</small></span><b>→</b></button><button class="action-row" data-go="assistant"><span class="action-icon violet">✧</span><span><b>Understand a report</b><small>Explore the AI assistant demo</small></span><b>→</b></button></article>
+  </div>
+  <p class="disclaimer">HealthVault is an organisational tool, not a medical provider. Demo information is fictional and must not be used for medical decisions.</p>
+</section>
+<section class="page" id="records"><div class="page-title"><div><div class="eyebrow">YOUR DOCUMENT LIBRARY</div><h1>Medical records</h1><p class="sub">Keep your reports, prescriptions and scans organised.</p></div><label class="primary upload-label">＋ Upload record<input type="file" id="file-input" multiple hidden></label></div>
+<div class="notice"><span class="notice-symbol">i</span><div><b>Demo mode</b><p>Files selected here are listed only in this browser session. They are not uploaded to a secure server.</p></div></div>
+<div class="filter-row"><button class="filter active">All records <b id="record-count">3</b></button><button class="filter">Lab reports</button><button class="filter">Prescriptions</button><button class="filter">Scans</button></div>
+<div class="panel records-panel"><div class="panel-head"><div><h2>All documents</h2><p>Sample records and files you select</p></div><input class="search" id="search" placeholder="Search records…"></div><div id="records-list" class="record-list"></div></div></section>
+<section class="page" id="healthcard"><div class="page-title"><div><div class="eyebrow">QUICK ACCESS, ON YOUR TERMS</div><h1>My health card</h1><p class="sub">A preview of the information you may choose to share.</p></div></div><div class="healthcard-layout"><article class="health-card"><div class="hc-top"><span class="hc-logo">✚</span><b>HealthVault</b><span class="hc-label">DEMO CARD</span></div><div class="hc-person"><div class="hc-avatar">A</div><div><h2>Alex Morgan</h2><p>Personal health profile</p></div></div><div class="hc-details"><div><small>DATE OF BIRTH</small><b>Not provided</b></div><div><small>BLOOD GROUP</small><b>Not provided</b></div></div><div class="hc-bottom"><span>Sample preview · Not for clinical use</span><span>HV — 000001</span></div></article><article class="panel share-panel"><span class="stat-icon green">▣</span><h2>Share selectively</h2><p>In a live version, you will be able to generate a time-limited QR code and choose exactly which details are visible.</p><div class="qr-placeholder"><span>▦</span><small>QR sharing not connected</small></div><button class="primary" disabled>QR sharing coming soon</button><small class="muted">No personal information is shared from this demo.</small></article></div></section>
+<section class="page" id="assistant"><div class="page-title"><div><div class="eyebrow">A CLEARER WAY TO READ YOUR RECORDS</div><h1>AI health assistant</h1><p class="sub">A concept for explaining medical terminology in plain language.</p></div><span class="muted-pill">DEMO</span></div><div class="assistant-box"><div class="assistant-welcome"><div class="assistant-spark">✧</div><h2>What would you like help understanding?</h2><p>Try a general question about medical terminology. Do not enter personal health information in this demo.</p></div><div class="suggestions"><button class="prompt">What is a complete blood count?</button><button class="prompt">What does blood pressure measure?</button><button class="prompt">What is an MRI scan?</button></div><div class="chat-output" id="chat-output"></div><form id="question-form" class="question-form"><input id="question" placeholder="Ask about a general health term…" autocomplete="off"><button class="primary">Send ↑</button></form><p class="ai-warning">This demo provides general educational information only. It does not analyse medical reports, diagnose conditions or replace a clinician.</p></div></section>
+</main></div><script src="app.js"></script>
+</body></html>
