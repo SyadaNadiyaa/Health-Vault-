@@ -33,10 +33,10 @@ information management and improve accessibility.
 
 ## 👩‍💻 Developer
 
-**Sehreen Tariq**
+**Syada Nadiya**
 
-[GitHub](https://github.com/Sehreen-Tariq) |
-[LinkedIn](https://www.linkedin.com/in/sahreen-tariq-b22b0643b/)
+[GitHub](https://github.com/SyadaNadiyaa) |
+[LinkedIn](www.linkedin.com/in/syada-nadiya-895539423)
 
 ---
 
